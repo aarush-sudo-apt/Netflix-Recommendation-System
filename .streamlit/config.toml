@@ -1,0 +1,15 @@
+[theme]
+# Netflix ka official red color
+primaryColor = "#E50914"
+
+# Pure black background 
+backgroundColor = "#000000"
+
+# Sidebar aur containers ke liye thoda greyish-black
+secondaryBackgroundColor = "#141414"
+
+# White text for contrast
+textColor = "#FFFFFF"
+
+# Clean font
+font = "sans serif"

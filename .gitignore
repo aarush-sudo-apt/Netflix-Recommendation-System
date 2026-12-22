@@ -1,0 +1,5 @@
+similarity.joblib
+*.joblib
+users.db
+.env
+__pycache__/
